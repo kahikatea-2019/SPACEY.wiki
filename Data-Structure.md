@@ -13,6 +13,6 @@ category_id | user_id      | category_name
 
 ### Cards
 
-card_id | user_id | Question | Answer | Date Created |
+card_id | category_id | Question | Answer | Date Created |
 ---|---------|-----------|---|---------|
 1  |    1    |     'What is h20?'     | 'Water'  |   'currentdate'    | 
