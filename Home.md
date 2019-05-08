@@ -1,5 +1,11 @@
 Welcome to the SPACEY wiki!
 
+Feel free to edit this wiki as you see fit. 
+
+A link to the article which sparked this idea can be found below.
+https://fs.blog/2018/12/spacing-effect/
+
+
 A typical spaced repetition system includes these key components:
 
 **A schedule for review of information.** Typical systems involve going over information after an hour, then a day, then every other day, then weekly, then fortnightly, then monthly, then every six months, then yearly. Guess correctly and the information moves to the next level and is reviewed less often. Guess incorrectly and it moves down a level and is reviewed more often.
