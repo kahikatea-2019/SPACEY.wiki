@@ -1,9 +1,9 @@
 ### Users
 
-user_id | username | password(hash)  
----|------|---------|------ 
-1  | Jane | #     | 
-2  | John | #     | 
+user_id | username      | password 
+---|-----------|------|
+1  | jarule  | # | 
+
 
 ### Categories
 
