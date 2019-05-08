@@ -1,6 +1,6 @@
 ### Users
 
-user_id | username      | edit 
+user_id | username      | hash 
 ---|-----------|------|
 1  | jarule  | # | 
 
