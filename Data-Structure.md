@@ -1,6 +1,6 @@
 ### Users
 
-user_id | username      | password 
+user_id | username      | edit 
 ---|-----------|------|
 1  | jarule  | # | 
 
